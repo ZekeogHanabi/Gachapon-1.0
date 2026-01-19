@@ -1,0 +1,186 @@
+{
+  "rarityProbabilities": {
+    "common": 54.49,
+    "uncommon": 30,
+    "rare": 10,
+    "epic": 5,
+    "legendary": 0.5,
+    "mythic": 0.1
+  },
+  "items": [
+    {
+      "id": "tonny_common",
+      "name": "Toni Lee Hopkins",
+      "rarity": "common",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462836147423154397/Toni-Lee-Hopkins-Mugshot.png?ex=696fa3d3&is=696e5253&hm=c58be1ad31f65ed0bf31e3c586586bfe2c1ba6d221bdc56dc0bdef63bae8a02d&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "jennifer_common",
+      "name": "Jennifer Jensen",
+      "rarity": "common",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462836269636915365/Hot-Mugshots-Jennifer-Jensen.png?ex=696fa3f0&is=696e5270&hm=d7648381f3e793ed782d3e459d436b4803efb436f2e5ce78e53bf36795528dbc&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "shia_common",
+      "name": "Shia LeBeouf",
+      "rarity": "common",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462836425652174983/Shia-LaBeouf-Mug-shot-Famous-Mugshots.png?ex=696fa416&is=696e5296&hm=f797e96d2d184417113de0e56eb1f2b2d20474799a96f9f52f281c6c25edda14&=&format=webp&quality=lossless&width=1009&height=1008"
+    },
+    {
+      "id": "paris_uncommon",
+      "name": "Paris Hilton",
+      "rarity": "uncommon",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462836585446903861/Star-News-Mugshots-Paris-Hilton-Mugshot-Famous.png?ex=696fa43c&is=696e52bc&hm=5dcfcf68514196783b58da2edcf680934637271be634d9bfc90ad6c427eaeb60&=&format=webp&quality=lossless&width=1008&height=1008"
+    },
+    {
+      "id": "al_pacino_uncommon",
+      "name": "Al Pacino",
+      "rarity": "uncommon",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462836928167809259/Celebrity-Mugshots-Al-Pacino-Mugshot.png?ex=696fa48d&is=696e530d&hm=f6550686222a5fbfa7d0b2ddbb3ebb8d10c76a8da5a8ebe60fd7c834b1862eca&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "justin_bieber_uncommon",
+      "name": "Justin Bieber",
+      "rarity": "uncommon",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462836894302998628/Justin-Bieber-Mugshot-Funniest-Mugshots.png?ex=696fa485&is=696e5305&hm=250fde74b847025322e1e6078e74c384d9ed7edfb311be4b2df5e518ab22ebe3&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "robert_downey_jr_rare",
+      "name": "Robert Downey Jr",
+      "rarity": "rare",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462837047336370309/Robert-Downey-Jr-Funny-Mugshots.png?ex=696fa4aa&is=696e532a&hm=836360a5c3f9376216bec2eb6b667e911926a1d878cbd2b66215a2edccc5b0b0&=&format=webp&quality=lossless&width=1010&height=1008"
+    },
+    {
+      "id": "bill_gates_rare",
+      "name": "Bill Gates",
+      "rarity": "rare",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462837260209619035/Bill-Gates-Mugshot-Celebrity-Mugshots.png?ex=696fa4dd&is=696e535d&hm=ed6c799a2dafa187c7c6f1b83c18439cb1ccb8043a7d73341bc3708334609974&=&format=webp&quality=lossless&width=1008&height=1008"
+    },
+    {
+      "id": "keanu_reeves_rare",
+      "name": "Keanu Reeves",
+      "rarity": "rare",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462837139816452180/Keanu-Reeves-Mugshot-Celebrity-Mugshots.png?ex=696fa4c0&is=696e5340&hm=22169aa9a60c95c86aa5e17dd04bc1c2176fe6d828a135e7944d8611438db6c0&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "tupac_shakur_rare",
+      "name": "Tupac Shakur",
+      "rarity": "rare",
+      "imageUrl": "https://cdn.discordapp.com/attachments/1462835805155229881/1462836468526612481/Famous-Rapper-Mugshots-Tupac-Shakur-Mugshot.png?ex=696fa420&is=696e52a0&hm=23500675fc4f95ce8ba2d9a2a91c6e77ba0a4b02a04071598c31862b90378fdb&"
+    },
+    {
+      "id": "el_chapo_rare",
+      "name": "El Chapo",
+      "rarity": "rare",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462868744173916230/160112-el-chapo-2016-mugshot-front.png?ex=696fc22f&is=696e70af&hm=9a2046b3bded196f944e132088d69d3d014438f7e96657e6d882e9bbb629975f&=&format=webp&quality=lossless&width=267&height=350"
+    },
+    {
+      "id": "sam_bankman_fried_rare",
+      "name": "Sam Bankman-Fried",
+      "rarity": "rare",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462868389163827399/image.png?ex=696fc1da&is=696e705a&hm=47118675455b9577be09f1d9aac2ad52b0477ec27d69f812e0353a4a7affd44f&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "tyler_the_creator_epic",
+      "name": "Tyler The Creator",
+      "rarity": "epic",
+      "imageUrl": "https://media.discordapp.net/attachments/1462817866913943573/1462836539141914768/IMG_0201.webp?ex=696fa431&is=696e52b1&hm=a46f157fa0179cf2700b64007cc3982acfa120856a7f31334f90345083b953dc&=&format=webp"
+    },
+    {
+      "id": "elvis_presley_epic",
+      "name": "Elvis Presley",
+      "rarity": "epic",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462836837436362835/Funny-Mugshots-Elvis-Presley-Mugshot.png?ex=696fa478&is=696e52f8&hm=788f7f0cbc9b346675ed7a440bad4b242f89b534e9630cc8511f5265a83f1bde&=&format=webp&quality=lossless&width=1008&height=1008"
+    },
+    {
+      "id": "snoop_dogg_epic",
+      "name": "Snoop Dogg",
+      "rarity": "epic",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462836524226711696/Rapper-Mugshots-Snoop-Dog-mugshot.png?ex=696fa42d&is=696e52ad&hm=0e257d8214af468cf9a17f82d108416b00f63de9994167e26e801425fae55d0d&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "diddy_epic",
+      "name": "Diddy",
+      "rarity": "epic",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462868702440587367/images.png?ex=696fc225&is=696e70a5&hm=c2eb16de1da984c1d84175be549e69390775c5eb90b03dbed51e3413895318c7&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "epstein_epic",
+      "name": "Epstein",
+      "rarity": "epic",
+      "imageUrl": "https://media.discordapp.net/attachments/1462817866913943573/1462867712022810791/epstein-booking-01-as-epa-190810_hpMain_4x3_992.jpg?ex=696fc139&is=696e6fb9&hm=e1f58a9ecfa245ae8d01021f67e2013ca58fa6f34ff1a9042a51ad5998217044&=&format=webp"
+    },
+    {
+      "id": "pablo_escobar_legendary",
+      "name": "Pablo Escobar",
+      "rarity": "legendary",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462835975091916871/Pablo-Escobar-Mugshot.png?ex=696fa3aa&is=696e522a&hm=1147287fcf8e8320afd92a27354b98b13d6a214bf19273858b2943b9c797e062&=&format=webp&quality=lossless&width=703&height=1008"
+    },
+    {
+      "id": "mick_jagger_legendary",
+      "name": "Mick Jagger",
+      "rarity": "legendary",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462836740741140480/Funny-Mugshots-Mick-Jagger-Mugshot.png?ex=696fa461&is=696e52e1&hm=f71609e90ebb38a75b03f4f53a8ce6853320bc9bc3044aa0529b776c9d5af86f&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "50_cent_legendary",
+      "name": "50 Cent",
+      "rarity": "legendary",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462836636239794401/50-Cent-Mugshot-Curtis-Jackson-Celebrity-Mugshots.png?ex=696fa448&is=696e52c8&hm=7108930a5da3cc7e7bead564da8d03b28ade336d75da529fc7cc3d958f44c9dc&=&format=webp&quality=lossless&width=1008&height=1008"
+    },
+    {
+      "id": "frank_sinatra_mythic",
+      "name": "Frank Sinatra",
+      "rarity": "mythic",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462837449679048859/Famous-Mugshots-Frank-Sinatra-Mugshot.png?ex=696fa50a&is=696e538a&hm=55c8c1d9958a105fe47c0f5968e9cc94c43682b19ed9f9402daaef0413d290a9&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "travis_scott_rare",
+      "name": "Travis Scott",
+      "rarity": "rare",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462873099966877747/travis-scott-mugshot-1538505733.png?ex=696fc63d&is=696e74bd&hm=f963a94a46a5d1836496d357ef4350d1d2552d902dce53ca36db03ff6a50b250&=&format=webp&quality=lossless&width=673&height=1008"
+    },
+    {
+      "id": "weeknd_uncommon",
+      "name": "Weeknd",
+      "rarity": "uncommon",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462873302505750559/the-weeknd-mugshot-billboard-650.png?ex=696fc66e&is=696e74ee&hm=20431fa92c06564f2900b849e5b473a7b35d58cdf39e72a73f7997d53832937a&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "trump_legendary",
+      "name": "Trump",
+      "rarity": "legendary",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462873658078003425/130896818_donaldtrumpfullmugshot.jpg.png?ex=696fc6c2&is=696e7542&hm=efe9a95a04e94d1499c8667aba5aac5a13114e4164c73aaeabb663f97d50ecd2&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "gucci_mane_common",
+      "name": "Gucci Mane",
+      "rarity": "common",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462874094180761721/130327100420-gucci-mane-032713.png?ex=696fc72a&is=696e75aa&hm=28c4a2bb9c15e3c2d4815e40460e9d2654165cd855249c2282ccf4e226026898&=&format=webp&quality=lossless&width=253&height=350"
+    },
+    {
+      "id": "wiz_khalifa_uncommon",
+      "name": "Wiz Khalifa",
+      "rarity": "uncommon",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462874341338517566/294251399_750x422.png?ex=696fc765&is=696e75e5&hm=22e2a0b80f6c7f2b8f8c0e0c1e393821381c27e575342b07333ed877970ef447&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "charlie_kirk_mythic",
+      "name": "Charlie Kirk",
+      "rarity": "mythic",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462895243568611471/images.png?ex=696fdadd&is=696e895d&hm=db2764b5652ffde5514e7ffe556005a83933646bb80edac1d348f965c9c32e3a&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "george_floyd_common",
+      "name": "George Floyd",
+      "rarity": "common",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462895444450480191/George_Floyd.png?ex=696fdb0d&is=696e898d&hm=0d4bbaea98ea43dbbf478d3d13dbf9d0b0ef4d8fadfa3b98a67f7e0efc487885&=&format=webp&quality=lossless"
+    },
+    {
+      "id": "george_droid_legendary",
+      "name": "George Droid",
+      "rarity": "legendary",
+      "imageUrl": "https://media.discordapp.net/attachments/1462835805155229881/1462895558565040321/artworks-SkfAT55XQNJYTu5c-zEhyFQ-t240x240.png?ex=696fdb28&is=696e89a8&hm=ba8fb413f75d2e4d7fe8b93e05c653759295df7794e104a6571e6b530fa511e3&=&format=webp&quality=lossless"
+    }
+  ]
+}
