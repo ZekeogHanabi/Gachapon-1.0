@@ -4,11 +4,11 @@ Bot de Discord tipo gacha desarrollado con Node.js y discord.js v14. Los usuario
 
 ## Características
 
-- ✅ Sistema de rolls persistente (SQLite)
-- ✅ Pool de ítems configurable con probabilidades por peso
-- ✅ Sistema de inventario/colección
-- ✅ Comandos slash con validaciones
-- ✅ Recarga automática del pool sin reiniciar el bot
+  Sistema de rolls persistente (SQLite)
+  Pool de ítems configurable con probabilidades por peso
+  Sistema de inventario/colección
+  Comandos slash con validaciones
+  Recarga automática del pool sin reiniciar el bot
 
 ## Instalación
 
@@ -28,15 +28,6 @@ Edita `.env` y agrega:
 - `CLIENT_ID`: ID de tu aplicación de Discord
 - `GUILD_ID`: ID del servidor donde quieres usar el bot
 
-## Configuración
-
-### Obtener el Token y IDs
-
-1. **DISCORD_TOKEN**: Ve a https://discord.com/developers/applications, crea una nueva aplicación, ve a "Bot" y copia el token.
-
-2. **CLIENT_ID**: En la misma página, ve a "General Information" y copia el "Application ID".
-
-3. **GUILD_ID**: En Discord, activa el modo desarrollador (Configuración > Avanzado > Modo desarrollador), luego haz clic derecho en tu servidor y selecciona "Copiar ID".
 
 ### Registrar comandos
 
@@ -60,6 +51,7 @@ npm start
 - `/balance` - Muestra tus rolls actuales
 - `/roll` - Gasta 1 roll para obtener un ítem aleatorio
 - `/collection` - Muestra tu colección de ítems
+- '/leaderboard' - Tabla de personas con mas rolls lanzados
 
 ## Personalizar el Pool
 
@@ -70,12 +62,9 @@ Edita `data/pool.json` para agregar, modificar o eliminar ítems. El formato es:
   "id": "identificador_unico",
   "name": "Nombre del ítem",
   "rarity": "common|uncommon|rare|epic|legendary|mythic",
-  "weight": 50,
   "imageUrl": "URL_de_la_imagen"
 }
 ```
-
-**Importante**: La probabilidad se calcula por peso (weight). Un ítem con `weight: 50` tiene el doble de probabilidad que uno con `weight: 25`. El pool se recarga automáticamente cada vez que se ejecuta `/roll` o `/collection`, así que no necesitas reiniciar el bot después de editar el archivo.
 
 ## Estructura del Proyecto
 
